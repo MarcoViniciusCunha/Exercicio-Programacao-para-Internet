@@ -1,0 +1,136 @@
+[
+  {
+    "id": 1,
+    "nome": "1 - Edson Arantes do Nascimento (Pelé)",
+    "imagem": "imgs/pele.jpg",
+    "resumo": "Pelé, nascido Edson Arantes do Nascimento, é amplamente considerado o maior jogador de futebol de todos os tempos, conhecido como 'O Rei do Futebol'. Ele ganhou a Copa do Mundo três vezes com o Brasil (1958, 1962, 1970), marcou mais de mil gols em sua carreira, e jogou pelo Santos FC e pelo New York Cosmos. Pelé foi um ícone global, um embaixador do futebol e um símbolo da ascensão negra na sociedade.",
+    "recordes": [
+      "Mais gols em toda a carreira: reconhecido pelo Guinness World Records com 1.279 gols em 1.363 partidas entre 1956 e 1977",
+      "Único jogador a ganhar três Copas do Mundo (1958, 1962, 1970)",
+      "Mais vitórias em Copas do Mundo de um jogador",
+      "Jogador mais jovem a ser campeão, a jogar final, a jogar em Copa e a marcar gol em uma Copa (17 anos)",
+      "Gols em Copas: 12 gols em 14 partidas",
+      "Maior artilheiro da história do Santos Futebol Clube, com 643 gols em 659 jogos oficiais (não oficiais são 1.091 gols)",
+      "Mais gols na história do Intercontinental Cup (Mundial de Clubes da época): 7 gols",
+      "Mais gols em um ano-calendário: 127 gols (1959), reconhecido pela FIFA",
+      "Maior artilheiro da história do Paulistão: 466 gols",
+      "Mais gols em uma edição de Paulistão: 58 gols em 1958",
+      "Maior artilheiro da Taça Brasil + Robertão (pré-Brasileirão) com 88 gols"
+    ],
+    "titulos": [
+      "3x Copa do Mundo FIFA → 1958 (Suécia), 1962 (Chile), 1970 (México)",
+      "2x Copa Libertadores → 1962, 1963",
+      "2x Copa Intercontinental (Mundial de Clubes) → 1962, 1963",
+      "1x Supercopa dos Campeões Intercontinentais → 1968",
+      "6x Campeonato Brasileiro (Taça Brasil / Robertão) → 1961, 1962, 1963, 1964, 1965, 1968",
+      "10x Campeonato Paulista",
+      "4x Torneio Rio-São Paulo → 1959, 1963, 1964, 1966",
+      "1x Copa Roca (atual Superclássico das Américas) → 1957"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "2 - Lionel Andrés Messi (La Pulga)",
+    "imagem": "imgs/messi.jpg",
+    "resumo": "Lionel Messi, nascido em Rosario, Argentina, é amplamente considerado um dos maiores jogadores de futebol de todos os tempos. Ele jogou a maior parte de sua carreira no Barcelona, conquistando inúmeros títulos nacionais e internacionais, e atualmente joga no Inter Miami. Messi também é capitão da Seleção Argentina e conquistou a Copa do Mundo de 2022, consolidando seu legado global.",
+    "recordes": [
+      "Maior artilheiro da história do Barcelona: 672 gols em 778 jogos",
+      "Mais gols em uma temporada de clube na Europa: 73 gols (2011-2012)",
+      "Maior artilheiro da história do Campeonato Espanhol: 474 gols",
+      "Recorde de 8 vezes vencedor da Bola de Ouro",
+      "Mais gols em um ano-calendário na era moderna: 91 gols (2012)",
+      "Mais gols em El Clásico: 26",
+      "Jogador com mais hat-tricks na história do futebol europeu",
+      "Mais gols na fase de grupos da Champions League: 80",
+      "Mais títulos na história: 41, empatado com Daniel Alves",
+      "Maior artilheiro da história da Seleção Argentina: 106 gols",
+      "Maior vencedor da chuteira de ouro: 6 vezes"
+    ],
+    "titulos": [
+      "1x Copa do Mundo FIFA → 2022",
+      "2x Copa América → 2021, 2024",
+      "3x Supercopa da UEFA → 2009, 2011, 2015",
+      "4x Liga dos Campeões da UEFA → 2006, 2009, 2011, 2015",
+      "10x Campeonato Espanhol → 2005, 2006, 2009, 2010, 2011, 2013, 2015, 2016, 2018, 2019",
+      "7x Copa del Rey → 2009, 2012, 2015, 2016, 2017, 2018, 2021",
+      "3x Campeonato Francês → 2022–23"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "3 - Cristiano Ronaldo dos Santos Aveiro (CR7)",
+    "imagem": "imgs/cr7.jpg",
+    "resumo": "Cristiano Ronaldo, nascido em Madeira, Portugal, é amplamente considerado um dos maiores jogadores de futebol da história. Ele jogou por clubes como Sporting, Manchester United, Real Madrid, Juventus e Al-Nassr, conquistando inúmeros títulos nacionais e internacionais. Também é capitão da Seleção Portuguesa, com quem venceu a Eurocopa de 2016 e a Liga das Nações de 2019 e 2025. Ronaldo é conhecido por sua força física, técnica, finalização e incrível capacidade de marcar gols.",
+    "recordes": [
+      "Maior artilheiro da história da Liga dos Campeões da UEFA: 140 gols",
+      "Mais gols em uma temporada da Liga dos Campeões: 17 gols (2013-2014)",
+      "Mais gols em uma edição de Eurocopa: 9 gols (2020)",
+      "Mais gols em um ano-calendário europeu da era moderna: 69 gols (2013)",
+      "Recorde de 5 vezes vencedor da Bola de Ouro",
+      "Maior artilheiro da Seleção Portuguesa: 123 gols",
+      "Único jogador a marcar em 5 Copas do Mundo diferentes",
+      "Mais hat-tricks na história da Liga dos Campeões: 8 hat-tricks",
+      "Mais jogos nas competições de clubes da UEFA: 197",
+      "Único jogador a marcar em três finais da UEFA Champions League",
+      "Único jogador a marcar em 11 jogos seguidos na UEFA Champions League"
+    ],
+    "titulos": [
+      "1x Eurocopa → 2016",
+      "2x Liga das Nações da UEFA → 2019, 2025",
+      "5x Liga dos Campeões da UEFA → 2008, 2014, 2016, 2017, 2018",
+      "7x Campeonato Nacional → 3x Premier League (Manchester United), 2x La Liga (Real Madrid), 2x Serie A (Juventus)",
+      "3x Supercopa da UEFA → 2014, 2016, 2017",
+      "3x Mundial de Clubes → 2008, 2014, 2016",
+      "1x Taça de Portugal → 2003-04"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "4 - Ronaldo Luís Nazário de Lima (O Fenômeno)",
+    "imagem": "imgs/ronaldo.jpeg",
+    "resumo": "Ronaldo, conhecido como 'Ronaldo Fenômeno', é um dos maiores atacantes da história do futebol. Nascido no Rio de Janeiro, Brasil, destacou-se por sua velocidade, dribles e faro de gol. Jogou por Cruzeiro, PSV, Barcelona, Inter de Milão, Real Madrid e Corinthians, além de ser um ícone da Seleção Brasileira, conquistando duas Copas do Mundo (1994 e 2002).",
+    "recordes": [
+      "Maior artilheiro da história das Copas do Mundo por um brasileiro: 15 gols",
+      "Mais gols em Copas do Mundo em uma única edição: 8 gols (2002)",
+      "Jogador mais jovem a ganhar a Bola de Ouro: 20 anos (1997)",
+      "3x Bola de Ouro: 1997, 2002, 2003",
+      "Único jogador a ganhar a Copa do Mundo, a Copa América e a Copa das Confederações",
+      "Maior artilheiro em Copas (2006): chegou a 15 gols",
+      "Mais rapido a marcar 100 gols na la liga: 105 jogos"
+
+    ],
+    "titulos": [
+      "2x Copa do Mundo FIFA → 1994, 2002",
+      "2x Copa América → 1997, 1999",
+      "1x Copa das Confederações → 1997",
+      "2x La Liga → 2003-04, 2004-05 (Real Madrid)",
+      "Copa do rey → 1996-97 (Barcelona)",
+      "1x UEFA Cup → 1997–98 (Inter de Milão)",
+      "2x Copa do Brasil → 1993 (Cruzeiro), 2009 (Corinthians)"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "5 - Diego Armando Maradona (El Pibe de Oro)",
+    "imagem": "imgs/maradona.jpeg",
+    "resumo": "Diego Maradona, nascido em Lanús, Argentina, é considerado um dos maiores jogadores da história do futebol. Famoso por sua habilidade, dribles e visão de jogo, Maradona brilhou principalmente no Napoli e na Seleção Argentina, conquistando a Copa do Mundo de 1986 e deixando um legado inesquecível no futebol mundial.",
+    "recordes": [
+      "Gol 'La mano de Dios' na Copa do Mundo de 1986",
+      "Gol do 'Século' contra a Inglaterra em 1986, eleito um dos maiores gols de todos os tempos",
+      "Maior ídolo da história do Napoli: 115 gols em 259 partidas",
+      "Capitão e líder da Argentina na Copa de 1986",
+      "Eleito melhor jogador do mundo em 1986 e 1989",
+      "Mais assistências e jogadas decisivas na história do Napoli",
+      "Único jogador a ganhar a Copa do Mundo praticamente sozinho, levando a Argentina ao título em 1986"
+    ],
+    "titulos": [
+      "1x Copa do Mundo FIFA → 1986 (México)",
+      "2x Copa Itália → 1987, 1990 (Napoli)",
+      "2x Supercopa da Itália → 1990, 1991 (Napoli)",
+      "1x UEFA Cup → 1989 (Napoli)",
+      "1x Campeonato Argentino → 1981 (Boca Juniors)",
+      "1x Copa del Rey → 1983 (Barcelona)",
+      "FIFA World Cup Golden Ball → 1986"
+    ]
+  }
+]
